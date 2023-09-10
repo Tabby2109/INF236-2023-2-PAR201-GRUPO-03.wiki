@@ -4,3 +4,4 @@ Página de inicio Wiki
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
+* [Modelo de dominio](Modelo_de_dominio)
