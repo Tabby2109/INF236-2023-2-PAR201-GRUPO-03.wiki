@@ -1,4 +1,4 @@
-Objetivo: Implementar un sistema digital para la toma de hora en exámenes en el área de imagenología del hospital.
+**Objetivo:** Implementar un sistema digital para la toma de hora en exámenes en el área de imagenología del hospital.
 
 **Criterios de éxito:**  
 * Mayor satisfacción del personal médico y los pacientes. 
