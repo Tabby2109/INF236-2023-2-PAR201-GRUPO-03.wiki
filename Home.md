@@ -2,3 +2,5 @@ Página de inicio Wiki
 
 * [Miembros del equipo](Miembros-del-equipo)
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
+* [Actores relevantes](Actores-relevantes)
+* [Diagrama de contexto](Diagrama-de-contexto)
