@@ -5,3 +5,4 @@ Página de inicio Wiki
 * [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
+* [Diagrama de secuencia](Diagrama-de-secuencia)
