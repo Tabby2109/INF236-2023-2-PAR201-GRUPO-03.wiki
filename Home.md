@@ -6,3 +6,4 @@ Página de inicio Wiki
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagrama de secuencias](Diagrama-de-secuencias)
+* [Evidencia Instalación Framework](Evidencia-Instalación-Framework)
