@@ -22,4 +22,6 @@ Video donde se muestra un ejemplo de como utilizar:
 
 El código de este prototipo se puede encontrar en la página principal:
 
-Puede acceder a la página principal mediante el siguiente [enlace](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-03)
+Puede acceder a la página principal mediante el siguiente [Enlace](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-03)
+
+Puede acceder a la carpeta con código principal del prototipo mediante el siguiente [Enlace](Proyecto-Analisis)
