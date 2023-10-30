@@ -7,3 +7,4 @@ Página de inicio Wiki
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagrama de secuencias](Diagrama-de-secuencias)
 * [Evidencia Instalación Framework](Evidencia-Instalación-Framework)
+* [Probar las pantallas](Probar-las-pantallas)
