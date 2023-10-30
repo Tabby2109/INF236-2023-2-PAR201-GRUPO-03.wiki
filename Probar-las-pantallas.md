@@ -21,3 +21,5 @@ Video donde se muestra un ejemplo de como utilizar:
 * https://www.youtube.com/watch?v=KNrN7Hrpc2A
 
 El código de este prototipo se puede encontrar en la página principal:
+
+Puede acceder a la página principal mediante el siguiente [enlace](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-03)
