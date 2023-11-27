@@ -20,3 +20,5 @@ Como grupo consideramos que el proyecto satisface todas las historias de usuario
 * Mini historial de cambios asociado al Rut del personal o medico
 * Filtrar horas según tipo de examen especifico
 * Filtrar horas según día, semana, mes especifico
+
+[Página de inicio](Home)
