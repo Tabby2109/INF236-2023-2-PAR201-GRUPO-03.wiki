@@ -8,3 +8,4 @@ Página de inicio Wiki
 * [Diagrama de secuencias](Diagrama-de-secuencias)
 * [Evidencia Instalación Framework](Evidencia-Instalación-Framework)
 * [Probar las pantallas](Probar-las-pantallas)
+* [Resultados finales del proyecto](Resultados-finales-del-proyecto)
