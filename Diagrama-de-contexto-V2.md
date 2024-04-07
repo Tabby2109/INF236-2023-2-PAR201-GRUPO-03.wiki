@@ -4,4 +4,4 @@ Diagrama de contexto actualizado según los nuevos requerimientos del cliente:
 
 Dado a los nuevos requerimientos del cliente y el cambio en la administración del personal del centro de salud, se tuvo que reelaborar el diagrama de contexto para representar de mejor manera el flujo de la información y como estas nuevas entidades interactúan con el sistema.
 
-[Inicio](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-03/wiki)
+* [Página de inicio](Home)
