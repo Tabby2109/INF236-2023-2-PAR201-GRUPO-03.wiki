@@ -7,3 +7,5 @@ Dentro de los nuevos cambios se pueden observar:
 * Personal unidad tiene un nuevo atributo "Equipo"
 * Paciente tiene nuevos atributos, como teléfono, dirección, fonasa, etc.
 * Hora examen contiene nuevos atributos, como el motivo del examen, el estado y posible diagnostico.
+
+* [Página de inicio](Home)
