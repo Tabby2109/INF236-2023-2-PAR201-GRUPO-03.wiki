@@ -16,4 +16,5 @@ Proyecto Ingeniería de software:
 
 * [Diagrama de contexto](Diagrama-de-contexto-V2)
 * [Modelo de Dominio](Modelo-de-Dominio-V2)
+* [Actores relevantes](Actores-relevantes-V2)
 
