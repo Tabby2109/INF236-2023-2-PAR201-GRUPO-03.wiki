@@ -21,6 +21,8 @@ va a necesitar confirmación adicional para aquella disponibilidad por parte de 
 
 - Los pacientes tienen la capacidad de hacer públicos sus resultados o no, para una mayor seguridad e integridad de sus datos.
 
+![Agendar_Hora](https://w7.pngwing.com/pngs/1015/482/png-transparent-telemedicine-personal-health-record-stethoscope-patient-health-hand-medical-diagnosis-business-thumbnail.png)
+
 ## 3) Registro dentro del sistema:
 
 - Ahora el sistema tiene una capacidad de auditoria completa, donde se pueden ver cada detalle y cambios realizados por el equipo a la hora de un paciente.
