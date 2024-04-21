@@ -25,5 +25,6 @@ va a necesitar confirmación adicional para aquella disponibilidad por parte de 
 
 - Ahora el sistema tiene la posibilidad de ver la disponibilidad del personal, sus licencias medicas y permisos administrativos.
 
+[Página de inicio](Home)
 
 
