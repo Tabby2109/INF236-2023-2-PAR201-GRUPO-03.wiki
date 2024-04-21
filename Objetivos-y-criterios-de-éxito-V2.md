@@ -3,6 +3,6 @@
 **Criterios de éxito:**  
 
 * Comodidad: Personal y pacientes pueden cumplir sus roles con mayor facilidad debido a la aplicación.
-* Acceso compartido: Todo el personal tiene las versión actualizada de las horas, ayudando a que se liberen de los problemas de coordinación.
+* Acceso compartido: Todo el personal tiene las versiones actualizada de las horas, ayudando a que se liberen de los problemas de coordinación.
 * Eficiencia: El personal demora menos tiempo en agendar al respecto de su antiguo sistema.
-* Trazabilidad: Los pacientes tienen acceso a información al respecto de las horas agendadas
+* Trazabilidad: Tanto pacientes como personal medico tienen acceso a información al respecto de las horas agendadas.
