@@ -11,6 +11,8 @@ va a necesitar confirmación adicional para aquella disponibilidad por parte de 
 
 - Al notificar los horarios en los que trabajan en el centro de salud, hay bloques protegidos en los cuales no se pueden reservar horas.
 
+![Agendar_Hora](https://agendapro.com/web_assets/img/Salud_6_Consulta_medica.webp)
+
 ## 2) Los pacientes y el sistema:
 
 - Los pacientes pueden ingresar al sistema a través de su RUT para ver sus exámenes, resultados y agendar horas (con su debida confirmación). Los datos de los pacientes son guardados dentro de la base de datos para facilitar y agilizar el sistema dentro del software.
