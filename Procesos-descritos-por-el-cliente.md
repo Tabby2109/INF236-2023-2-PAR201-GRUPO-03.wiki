@@ -1,4 +1,4 @@
-1) Agendar una hora:
+**## 1) Agendar una hora:**
 
 - Ahora con los nuevos cambios y requerimientos del cliente, la acción de agendar una hora lo pueden realizar los pacientes también, sin embargo,
 va a necesitar confirmación adicional para aquella disponibilidad por parte de los Tens.
@@ -11,7 +11,7 @@ va a necesitar confirmación adicional para aquella disponibilidad por parte de 
 
 - Al notificar los horarios en los que trabajan en el centro de salud, hay bloques protegidos en los cuales no se pueden reservar horas.
 
-2) Los pacientes y el sistema:
+**## 2) Los pacientes y el sistema:**
 
 - Los pacientes pueden ingresar al sistema a través de su RUT para ver sus exámenes, resultados y agendar horas (con su debida confirmación). Los datos de los pacientes son guardados dentro de la base de datos para facilitar y agilizar el sistema dentro del software.
 
@@ -19,7 +19,7 @@ va a necesitar confirmación adicional para aquella disponibilidad por parte de 
 
 - Los pacientes tienen la capacidad de hacer públicos sus resultados o no, para una mayor seguridad e integridad de sus datos.
 
-3) Registro dentro del sistema:
+**## 3) Registro dentro del sistema:**
 
 - Ahora el sistema tiene una capacidad de auditoria completa, donde se pueden ver cada detalle y cambios realizados por el equipo a la hora de un paciente.
 
